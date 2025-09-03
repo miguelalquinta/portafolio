@@ -1,8 +1,8 @@
 @import url('https://fonts.googleapis.com/css2?family=Krona+One&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
 
 :root{
-    --color-primario:#A62C2C;
-    --color-secundario:#E83F25;
+    --color-primario:#000000;
+    --color-secundario:#16FF00;
     --color-terciario:#EA7300;
     --color-hover:#D3CA79;
 
@@ -27,15 +27,19 @@ body{
 
 .header_menu{
     display:flex;
-    gap: 80px;    
+    gap: 25px;    
 }
 
 .header_menu_link{
     font-family: var(--fuente-monserrat);
-    font-size: 1.5rem;
+    font-size: 1.3rem;
     font-weight: 600;
     color: var(--color-terciario);
     text-decoration: none;
+}
+
+.header_menu_link:hover{
+    background-color: var(--color-hover);
 }
 
 .titulo-destaque{
@@ -43,7 +47,7 @@ body{
 }
 
 .presentacion{
-    padding: 5% 20%;
+    padding: 3% 20%;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -59,12 +63,14 @@ body{
 
 .presentacion_contenido_titulo{
     font-family: var(--fuente-Krona);
-    font-size: 2.25rem;
+    font-size: 1.7rem;
+    text-align: justify;
 }
 
 .presentacion_contenido_texto{
     font-family: var(--fuente-monserrat);
     font-size: 1.5rem;
+    text-align: justify;
 }
 
 .presentacion_enlaces{
@@ -103,6 +109,8 @@ body{
 
 .presentacion_imagen{
     width: 50%;
+    border-radius: 100px;
+    border: 5px solid #EA7300;
 }
 
 .footer{
@@ -111,7 +119,7 @@ body{
     color: var(--color-primario);
     text-align: center;
     font-family: var(--fuente-monserrat);
-    font-size: 1.5rem;
+    font-size: 1.0rem;
 }
 
 @media(max-width:1200px){
