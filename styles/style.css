@@ -30,6 +30,42 @@ body{
     gap: 25px;    
 }
 
+/* Estilo para el botón que activa el menú */
+.header_menu_button {
+    padding: 15px;
+    border: none;
+    cursor: pointer;
+    font-family: var(--fuente-monserrat);
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: var(--color-terciario);
+    background-color: #000000;
+}
+
+/* Contenedor de los enlaces del menú desplegable */
+.header_menu_dropdown {
+    display: none; /* Oculta el contenido del menú por defecto */
+    position: absolute;
+    min-width: 160px;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    z-index: 1; /* Asegura que el menú se muestre encima de otros elementos */
+    color: #000000;
+    background-color: #000000;
+}
+
+/* Estilo para los enlaces dentro del menú desplegable */
+.header_menu_dropdown a {
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+}
+
+/* Muestra el menú desplegable cuando se pasa el cursor sobre el botón o el propio menú */
+.header_menu_button:hover + .header_menu_dropdown,
+.header_menu_dropdown:hover {
+    display: block;
+}
+
 .header_menu_link{
     font-family: var(--fuente-monserrat);
     font-size: 1.3rem;
@@ -64,7 +100,6 @@ body{
 .presentacion_contenido_titulo{
     font-family: var(--fuente-Krona);
     font-size: 1.7rem;
-    text-align: justify;
 }
 
 .presentacion_contenido_texto{
