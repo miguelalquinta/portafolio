@@ -39,7 +39,7 @@ body{
     font-size: 1.3rem;
     font-weight: 600;
     color: var(--color-terciario);
-    background-color: #000000;
+    background-color: transparent;
 }
 
 /* Contenedor de los enlaces del menú desplegable */
